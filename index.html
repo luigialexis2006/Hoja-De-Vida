@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hoja de Vida | William Alexis Rodríguez Castaño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1320; /* background print-safe dark */
+      --card:#0f172a;
+      --muted:#94a3b8;
+      --text:#e2e8f0;
+      --accent:#22d3ee; /* cyan */
+      --chip:#1e293b;
+      --border:#23304a;
+      --link:#38bdf8;
+      --shadow: 0 10px 30px rgba(2,8,23,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:var(--text); background:linear-gradient(180deg,#0a0f1d 0%, #0b1320 50%, #0a0f1d 100%);
+      -webkit-font-smoothing:antialiased; line-height:1.55;
+    }
+    .container{max-width:1000px;margin:48px auto;padding:0 20px}
+    .resume{background:var(--card); border:1px solid var(--border); border-radius:22px; box-shadow:var(--shadow)}
+    header{display:flex; gap:24px; padding:28px 28px 12px; align-items:center}
+    .avatar{width:86px;height:86px;border-radius:18px;background:linear-gradient(135deg,#111827, #0b1320); display:grid; place-items:center; border:1px solid var(--border)}
+    .avatar svg{width:50px;height:50px; opacity:.9; fill:var(--accent)}
+    .title h1{margin:0; font-size:28px; letter-spacing:.2px}
+    .title p{margin:6px 0 0; color:var(--muted)}
+    .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .meta a, .meta span{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--border); border-radius:999px; background:var(--chip); color:var(--text); text-decoration:none; font-size:14px}
+    .meta a:hover{border-color:var(--accent); box-shadow:0 0 0 2px rgba(34,211,238,.15)}
+
+    .content{display:grid; grid-template-columns: 370px 1fr; gap:24px; padding:8px 28px 28px}
+    @media (max-width:880px){ .content{grid-template-columns:1fr} header{flex-direction:column; align-items:flex-start} }
+
+    .card{background:rgba(255,255,255,.02); border:1px solid var(--border); border-radius:18px; padding:18px}
+    h2{margin:0 0 12px; font-size:16px; letter-spacing:.3px; color:#eaf2ff}
+    h3{margin:10px 0 4px; font-size:15px}
+    .muted{color:var(--muted)}
+    .badge{display:inline-block; padding:.35rem .65rem; border-radius:999px; background:var(--chip); border:1px solid var(--border); font-size:13px; margin:4px 6px 0 0}
+    .list{margin:8px 0 0; padding-left:18px}
+    .list li{margin:6px 0}
+    .split{display:grid; grid-template-columns:1fr auto; gap:8px}
+    .pill{padding:.45rem .7rem; border-radius:999px; border:1px dashed var(--border); color:var(--muted); font-size:13px}
+    .kicker{font-weight:600; color:var(--accent)}
+    .divider{height:1px;background:var(--border); margin:14px 0}
+    a{color:var(--link)}
+    /* Print styles */
+    @media print{
+      :root{ --bg:#fff; --card:#fff; --text:#0b1220; --chip:#f6f8fb; --border:#dbe4f0; --muted:#475569; --accent:#0ea5e9; --link:#0369a1 }
+      body{background:#fff}
+      .resume{box-shadow:none}
+      .meta a{background:#fff}
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="resume">
+      <!-- Encabezado -->
+      <header>
+        <div class="avatar" aria-hidden="true">
+          <!-- Minimal avatar icon -->
+          <svg viewBox="0 0 24 24" role="img"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z"/></svg>
+        </div>
+        <div class="title">
+          <h1>William Alexis Rodríguez Castaño</h1>
+          <p>Aprendiz SENA – Desarrollo de Software | Front-End & Back-End Jr.</p>
+          <div class="meta">
+            <span class="pill">C.C. 1092852338</span>
+            <span class="pill">18 años</span>
+            <span class="pill">Soltero</span>
+            <span class="pill">Armenia, Quindío (nac.) · Circacia, Quindío (res.)</span>
+            <a href="mailto:alexiscastano99@gmail.com">alexiscastano99@gmail.com</a>
+            <a href="https://github.com/luigialexis2006" target="_blank" rel="noopener">github.com/luigialexis2006</a>
+          </div>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Columna Izquierda -->
+        <aside class="left">
+          <article class="card">
+            <h2>Perfil</h2>
+            <p>
+              Soy aprendiz del <span class="kicker">SENA (ADS)</span>, autodidacta y orientado a resultados. Manejo <strong>JavaScript, Java, Python, TypeScript, C#, HTML, CSS y XML</strong>. Trabajo con bases de datos <strong>MySQL Workbench, MongoDB y PostgreSQL</strong>. Aplico <strong>Scrum</strong>, documento con <strong>Notion</strong> y gestiono tareas en <strong>Jira</strong>. Experiencia en la creación de proyectos de tamaño medio y conocimientos básicos en IA. Mi meta es trabajar, seguir formándome y escalar en la industria de software.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Formación – SENA</h2>
+            <div class="split">
+              <div>
+                <h3>Tecnólogo – Análisis y Desarrollo de Software</h3>
+                <p class="muted">Servicio Nacional de Aprendizaje (SENA)</p>
+              </div>
+              <div class="muted">08/07/2024 – 25/10/2026</div>
+            </div>
+            <ul class="list">
+              <li><strong>Etapa lectiva:</strong> 08/07/2024 – 25/04/2026</li>
+              <li><strong>Etapa productiva:</strong> 26/04/2026 – 25/10/2026</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2>Habilidades Técnicas</h2>
+            <div>
+              <span class="badge">JavaScript</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">Java</span>
+              <span class="badge">Python</span>
+              <span class="badge">C#</span>
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">XML</span>
+              <span class="badge">Angular</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">Odoo</span>
+              <span class="badge">Git & GitHub</span>
+              <span class="badge">Notion</span>
+              <span class="badge">Jira</span>
+            </div>
+            <div class="divider"></div>
+            <p class="muted"><strong>Bases de datos:</strong> MySQL Workbench · MongoDB · PostgreSQL</p>
+            <p class="muted"><strong>Metodologías:</strong> Scrum (práctica en proyectos) </p>
+          </article>
+
+          <article class="card">
+            <h2>Habilidades Blandas</h2>
+            <div>
+              <span class="badge">Trabajo en equipo</span>
+              <span class="badge">Comunicación</span>
+              <span class="badge">Resolución de problemas</span>
+              <span class="badge">Adaptabilidad</span>
+              <span class="badge">Aprendizaje continuo</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2>Datos Personales</h2>
+            <ul class="list">
+              <li><strong>Nombre completo:</strong> William Alexis Rodríguez Castaño</li>
+              <li><strong>Cédula:</strong> 1092852338</li>
+              <li><strong>Fecha de nacimiento:</strong> 04/09/2006</li>
+              <li><strong>Estado civil:</strong> Soltero</li>
+              <li><strong>Dirección:</strong> Barrio Medio Ambiente, Mz. C, Casa 21 – Circasia, Quindío</li>
+              <li><strong>Lugar de nacimiento:</strong> Armenia, Quindío</li>
+            </ul>
+          </article>
+        </aside>
+
+        <!-- Columna Derecha -->
+        <section class="right">
+          <article class="card">
+            <h2>Proyectos Académicos / Personales</h2>
+            <div>
+              <h3>Sistema de Gestión para Cantina Escolar</h3>
+              <p class="muted">JavaScript · Node.js · JSON</p>
+              <ul class="list">
+                <li>Arquitectura liviana para equipos antiguos (Windows 7, 32‑bit).</li>
+                <li>Manejo de mesas, productos, ventas del día y copias de seguridad.</li>
+              </ul>
+            </div>
+            <div class="divider"></div>
+            <div>
+              <h3>Aplicación de Triage para Clínica en Odoo</h3>
+              <p class="muted">Python · Odoo · XML — <strong>Hackatón Cloud Lion (certificado)</strong></p>
+              <ul class="list">
+                <li>Captura de signos vitales y clasificación automática por tipo de atención.</li>
+                <li>Vista Kanban con estados y reglas de color dinámicas.</li>
+              </ul>
+            </div>
+            <div class="divider"></div>
+            <div>
+              <h3>Tienda Online con Conexión MySQL</h3>
+              <p class="muted">Java · MySQL</p>
+              <ul class="list">
+                <li>Módulos de catálogo, carrito y reporte de pedidos.</li>
+                <li>DAO y buenas prácticas de acceso a datos.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2>Experiencia Relevante</h2>
+            <ul class="list">
+              <li>Participación y liderazgo técnico en <strong>proyectos medianos</strong> con enfoque full‑stack.</li>
+              <li>Versionamiento con <strong>Git/GitHub</strong>, issues y ramas feature.</li>
+              <li>Trabajo ágil con <strong>Scrum</strong>: planificación, dailies, reviews y retrospectivas.</li>
+              <li>Documentación de procesos y requisitos en <strong>Notion</strong> y seguimiento en <strong>Jira</strong>.</li>
+              <li>Exploración de <strong>IA</strong> para análisis y soporte a decisiones (nivel básico).</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2>Referencias</h2>
+            <p class="muted">Por el momento no incluidas. <em>Disponibles a solicitud.</em></p>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
